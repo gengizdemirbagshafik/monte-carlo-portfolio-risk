@@ -52,9 +52,6 @@ This project also helped me get more comfortable with Python, financial statisti
 
 Python, NumPy, Pandas, Matplotlib, Seaborn, yfinance and Google Colab.
 
-## How to Run
-
-Open the notebook in Google Colab and run the cells in order. Since the code pulls historical market data automatically, the results may be different depending on when you run it.
 
 ## Limitations and Future Improvements
 
